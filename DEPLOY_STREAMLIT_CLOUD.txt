@@ -1,0 +1,74 @@
+COMO PUBLICAR O APP NO STREAMLIT COMMUNITY CLOUD (gratuito)
+Organizador de Atividades Acadêmicas - Edilene Chagas Faria
+============================================================
+
+A ideia: enviar o projeto para o GitHub e conectar ao Streamlit Cloud,
+que instala o requirements.txt e deixa o app no ar num link fixo.
+
+------------------------------------------------------------
+PARTE 1 - CRIAR A CONTA NO GITHUB (só na primeira vez)
+------------------------------------------------------------
+1. Acesse https://github.com e crie uma conta gratuita.
+2. Confirme o e-mail.
+
+------------------------------------------------------------
+PARTE 2 - CRIAR O REPOSITÓRIO
+------------------------------------------------------------
+1. No GitHub, clique no botão "+" (canto superior direito) > "New repository".
+2. Repository name: organizador-atividades
+3. Deixe como "Public".
+4. NÃO marque "Add a README" (o projeto já tem os arquivos).
+5. Clique em "Create repository".
+6. Na tela seguinte, copie o endereço que aparece, algo como:
+   https://github.com/SEU-USUARIO/organizador-atividades.git
+
+------------------------------------------------------------
+PARTE 3 - ENVIAR O PROJETO (no PowerShell, dentro da pasta)
+------------------------------------------------------------
+Entre na pasta do projeto e rode os comandos, um por vez:
+
+   cd "D:\Projetos IA\Lógica de Programação em IA\projeto_streamlit_edilene_chagas_faria"
+
+   git remote add origin https://github.com/SEU-USUARIO/organizador-atividades.git
+   git branch -M main
+   git push -u origin main
+
+(Troque SEU-USUARIO pelo seu nome de usuário do GitHub.)
+Na primeira vez, o Git vai pedir para você fazer login no GitHub. Siga as
+instruções da janela que abrir.
+
+OBS.: o repositório local já está pronto, com o primeiro commit feito.
+Você só precisa ligá-lo ao GitHub (comandos acima).
+
+------------------------------------------------------------
+PARTE 4 - PUBLICAR NO STREAMLIT CLOUD
+------------------------------------------------------------
+1. Acesse https://share.streamlit.io e entre com a sua conta do GitHub.
+2. Clique em "Create app" > "Deploy a public app from GitHub".
+3. Preencha:
+   - Repository: SEU-USUARIO/organizador-atividades
+   - Branch: main
+   - Main file path: app.py
+4. Clique em "Deploy".
+5. Aguarde alguns minutos (ele instala o requirements.txt). Pronto: o app
+   fica no ar num endereço fixo, como:
+   https://organizador-atividades.streamlit.app
+
+------------------------------------------------------------
+COMO ATUALIZAR O APP DEPOIS
+------------------------------------------------------------
+Sempre que mudar o código, rode na pasta do projeto:
+
+   git add .
+   git commit -m "descreva a mudança"
+   git push
+
+O Streamlit Cloud detecta o envio e atualiza o app sozinho.
+
+------------------------------------------------------------
+OBSERVAÇÃO IMPORTANTE SOBRE OS DADOS
+------------------------------------------------------------
+No Streamlit Cloud o armazenamento é temporário: as atividades cadastradas
+pelo navegador podem ser apagadas quando o app reinicia ou é atualizado.
+Para uma demonstração ou portfólio, isso é suficiente. Para guardar dados
+de forma permanente, seria preciso usar um banco de dados externo.

@@ -1,0 +1,52 @@
+COMO EXECUTAR A APLICAÇÃO
+Organizador de Atividades Acadêmicas
+Autora: Edilene Chagas Faria - Bacharelado em IA / IFAP
+========================================================
+
+PASSO 1 - Abrir o terminal
+Aperte a tecla Windows, digite PowerShell e abra.
+(O Prompt de Comando também funciona.)
+
+PASSO 2 - Entrar na pasta do projeto
+Copie o comando abaixo, cole no terminal e aperte Enter:
+
+    cd "D:\Projetos IA\Lógica de Programação em IA\projeto_streamlit_edilene_chagas_faria"
+
+Se você descompactou o projeto em outro lugar, troque o caminho pela
+pasta onde estão os arquivos app.py e requirements.txt.
+
+PASSO 3 - Instalar as bibliotecas (só na primeira vez)
+
+    pip install -r requirements.txt
+
+Isso instala o Streamlit e o pandas. Só precisa fazer uma vez.
+
+PASSO 4 - Rodar o aplicativo
+
+    streamlit run app.py
+
+O navegador abre sozinho em http://localhost:8501
+Se não abrir, digite esse endereço no navegador.
+
+PASSO 5 - Encerrar
+Volte ao terminal e aperte Ctrl + C.
+Para abrir de novo depois, repita apenas os passos 2 e 4.
+
+
+SE APARECER ALGUM ERRO
+========================================================
+
+- "streamlit não é reconhecido..."
+  Use:  python -m streamlit run app.py
+
+- "pip não é reconhecido..."
+  Use:  python -m pip install -r requirements.txt
+  Se nem "python" funcionar, instale o Python pelo site python.org
+  e marque a opção "Add Python to PATH" durante a instalação.
+
+- Porta 8501 ocupada
+  Rode em outra porta:  streamlit run app.py --server.port=8502
+  e acesse http://localhost:8502
+
+- Firewall pedindo permissão na primeira vez
+  Clique em "Permitir acesso".

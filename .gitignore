@@ -1,0 +1,24 @@
+# Dados gravados em tempo de execução (cada usuário gera o seu)
+dados_atividades.json
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configurações locais de editores
+.vscode/
+.idea/
+
+# Segredos (nunca enviar para o repositório)
+.env
+.streamlit/secrets.toml
+
+# Sistema operacional
+Thumbs.db
+.DS_Store

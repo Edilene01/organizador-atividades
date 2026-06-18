@@ -1,0 +1,50 @@
+[
+  {
+    "titulo": "Entregar projeto final em Streamlit",
+    "disciplina": "Lógica de Programação em IA",
+    "tipo": "Projeto",
+    "data_entrega": "2026-06-19",
+    "prioridade": "Alta",
+    "horas_estimadas": 8.0,
+    "observacoes": "Subir via SUAP com app.py e requirements.txt",
+    "lembrete_ativo": true,
+    "antecedencia": 3,
+    "concluida": false
+  },
+  {
+    "titulo": "Lista de exercícios de Lógica Matemática",
+    "disciplina": "Lógica Matemática",
+    "tipo": "Lista de exercícios",
+    "data_entrega": "2026-06-14",
+    "prioridade": "Média",
+    "horas_estimadas": 3.0,
+    "observacoes": "",
+    "lembrete_ativo": true,
+    "antecedencia": 2,
+    "concluida": false
+  },
+  {
+    "titulo": "Resumo do artigo de Introdução à IA",
+    "disciplina": "Introdução a Inteligência Artificial",
+    "tipo": "Leitura",
+    "data_entrega": "2026-06-25",
+    "prioridade": "Baixa",
+    "horas_estimadas": 2.0,
+    "observacoes": "Resumo de 1 página",
+    "lembrete_ativo": false,
+    "antecedencia": 3,
+    "concluida": false
+  },
+  {
+    "titulo": "Apresentação de Inglês Instrumental",
+    "disciplina": "Inglês Instrumental",
+    "tipo": "Seminário",
+    "data_entrega": "2026-06-11",
+    "prioridade": "Alta",
+    "horas_estimadas": 4.0,
+    "observacoes": "",
+    "lembrete_ativo": false,
+    "antecedencia": 3,
+    "concluida": true
+  }
+]

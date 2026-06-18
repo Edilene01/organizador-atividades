@@ -1,0 +1,16 @@
+Prezado(a) professor(a),
+
+Segue o meu projeto da atividade final: o Organizador de Atividades
+Acadêmicas. Fiz em Python com Streamlit. A ideia veio de um problema que eu
+vivia na prática, o de perder prazo de prova e trabalho por não ter um lugar
+só para anotar tudo. No aplicativo eu cadastro cada atividade com disciplina,
+tipo, data e prioridade, e ligo um lembrete escolhendo quantos dias antes
+quero ser avisada. A agenda mostra as entregas em ordem de data, e o painel
+resume tudo em números e num gráfico por disciplina. Como os dados são
+gravados em arquivo, nada se perde ao fechar o programa. Para rodar, é só
+instalar o que está no requirements.txt e executar streamlit run app.py.
+Fico à disposição para demonstrar o funcionamento e explicar o código na
+apresentação.
+
+Atenciosamente,
+Edilene Chagas Faria, Bacharelado em IA (IFAP)
